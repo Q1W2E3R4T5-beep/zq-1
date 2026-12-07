@@ -1,0 +1,14 @@
+{
+  "version": "1.1",
+  "date": "2026-12-07",
+  "skills": [
+    "guided-test-workflow",
+    "ruihui-test-scenarios"
+  ],
+  "scope": [
+    "管理端",
+    "工控端",
+    "PDA",
+    "WMS"
+  ]
+}

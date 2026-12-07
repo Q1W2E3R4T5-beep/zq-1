@@ -1,0 +1,3 @@
+interface:
+  display_name: "瑞辉 MOM/WMS 测试场景库"
+  short_description: "复用交接中的仓储与制造场景，整理业务规则并生成可追溯的测试用例"

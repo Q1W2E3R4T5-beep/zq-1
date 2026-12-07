@@ -1,0 +1,22 @@
+{
+  "docs/quick-start.md": "765925f8f9ef3a76755afe3a378839bc972fcfe55cb23b61ca2a1f23b2de3f48",
+  "docs/team-case-standard.md": "b55c21213a49491d6a0581e573e4cec3160070752d676d60a3e5efa2b40e1f0a",
+  "README.md": "7134f3d46ef34b3b8aec171f3a16c136578908dbd9f8fa4b454feb436d6014ce",
+  "skills/guided-test-workflow/agents/openai.yaml": "c40d2ab877cb09b65937d6a20ed409a504008501f2e1e3254273e418f25cef6f",
+  "skills/guided-test-workflow/INSTALL.md": "ec647a022e512ec034d10207cd33917a28fd53a52230f427e35e93ba5fdd1f74",
+  "skills/guided-test-workflow/references/auto-execution.md": "dbb5e1cc432f641272c7466e515a64c3e07d1a898924f362f569412fa7253879",
+  "skills/guided-test-workflow/references/automation-and-bugs.md": "9e18fa2577d736b6e53e22223b19640ea88fadce7017aafc623cada3ff19a379",
+  "skills/guided-test-workflow/references/intake-and-cases.md": "f93670452806ccc814c86aaa13c88952f365b4c915392a0a7437e82e89afc7a0",
+  "skills/guided-test-workflow/references/project-profile.md": "80ed921448a5b8b1e6ade0dd8fd57a3b8bb30f1d61750d479a6491535fdbaadb",
+  "skills/guided-test-workflow/references/team-case-standard.md": "b55c21213a49491d6a0581e573e4cec3160070752d676d60a3e5efa2b40e1f0a",
+  "skills/guided-test-workflow/references/test-dimensions.md": "a8d101aa9fee88862b9e1d91dfaa80c896df58551f244f9b97e0660f3fb4a45a",
+  "skills/guided-test-workflow/SKILL.md": "1195177d93b0198bcce86d5700d4ff57b5293beb65d18209a31ad937bb5a587d",
+  "skills/ruihui-test-scenarios/agents/openai.yaml": "44fa1e356c6ff72e22f58cf03209e3354d58e7f9c7a0cc20f6325c52a9dc793f",
+  "skills/ruihui-test-scenarios/references/history.md": "7a63efa0396ea63dbba203265fb690a4be39354dc35e5f72b0337b5dfa39a1b0",
+  "skills/ruihui-test-scenarios/references/mom.md": "b70ed30cb91a3bd2eb54360393feb8d02d12b0e9374ad2b092817657610b2f97",
+  "skills/ruihui-test-scenarios/references/sources.md": "1354031e0b9f9a1afe1e242e8a45f280fc1ddf52b37eb8818ba0b9ff5f788383",
+  "skills/ruihui-test-scenarios/references/test-data.md": "7c4a4cc317395d09985cbff5367400f59765a25e127ab86eefb84facabbd24d1",
+  "skills/ruihui-test-scenarios/references/wms.md": "cf91c5eb5264be25b1224beb479ec0e139b6de64a05f9e860d5dcc875cff54c1",
+  "skills/ruihui-test-scenarios/SKILL.md": "17ec1efddeb6035afd65cc1cf4d704a236dfbba0a7ad6650bd7bcfb4bb71b229",
+  "version.json": "e25c8e1b9078ee04e12a7a1d26ec06da9068ae2613d559af95e21d2859f76dce"
+}

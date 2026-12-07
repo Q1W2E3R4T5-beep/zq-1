@@ -1,0 +1,4 @@
+interface:
+  display_name: "MOM 多项目问答式测试闭环"
+  short_description: "复用共用业务规则，询问项目差异，人工评审用例后自动化执行并追踪缺陷"
+  default_prompt: "使用 $guided-test-workflow，先确认本次项目和环境，复用共用规则并询问项目差异，生成用例供我评审，通过后执行自动化并整理Bug。"
